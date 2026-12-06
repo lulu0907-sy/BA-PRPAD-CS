@@ -1,0 +1,14 @@
+name: ba_prpad
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy=1.26
+  - pandas=2.2
+  - scipy=1.13
+  - matplotlib=3.8
+  - netcdf4=1.6
+  - geopandas=0.14
+  - fiona=1.9
+  - shapely=2.0
+  - scikit-learn=1.5

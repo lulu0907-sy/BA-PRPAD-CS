@@ -1,0 +1,70 @@
+{
+  "status": "EXTENDED_SELECTED_LEVEL1_CHECKS_PASS",
+  "checks": [
+    {
+      "check": "F03 ablation calibration and pAUC",
+      "rows": 24,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "F03 ablation operating points",
+      "rows": 72,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "F03 scale summary",
+      "rows": 22,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "S02 calibration strata and pAUC",
+      "rows": 280,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E02 transition_summary",
+      "rows": 360,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E02 case_bootstrap_ci",
+      "rows": 810,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E02 condition_mean",
+      "rows": 120,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E02 background_curve",
+      "rows": 606,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E02 matched_burden_brackets",
+      "rows": 6,
+      "max_abs_error": 0,
+      "status": "PASS"
+    }
+  ],
+  "limits": [
+    "F03 selected ablation and scale summaries only, not robustness scenario re-aggregation",
+    "S02 strata pAUC only; no raw MAD recalculation",
+    "E02 original statistic routine replay, not independent detector scoring",
+    "E03/E04/DATA_QC and full figure generation not checked"
+  ],
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

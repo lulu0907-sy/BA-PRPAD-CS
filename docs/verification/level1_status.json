@@ -1,0 +1,7 @@
+{
+  "status": "SELECTED_LEVEL1_RELEASE_CHECKS_PASS",
+  "checks": 18,
+  "numeric_records": 7124,
+  "max_abs_error": 2.145505995088115e-14,
+  "limits": "Selected frozen-result checks only; see phase status files and docs/LEVEL1.md."
+}

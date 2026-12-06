@@ -1,0 +1,25 @@
+{
+  "python": "3.10.21",
+  "system": "Linux",
+  "machine": "x86_64",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "netCDF4": "1.6.5",
+    "matplotlib": "3.8.4",
+    "h5py": null,
+    "joblib": "1.6.0",
+    "PyYAML": null,
+    "rasterio": null,
+    "geopandas": null,
+    "shapely": null,
+    "pyproj": null,
+    "xarray": null,
+    "tqdm": null,
+    "Pillow": "10.4.0",
+    "seaborn": null,
+    "pyarrow": null
+  }
+}

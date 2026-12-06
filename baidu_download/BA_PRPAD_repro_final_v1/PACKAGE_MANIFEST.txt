@@ -1,0 +1,57 @@
+CODE_FLOW_AND_OUTPUTS.md
+NPY_USAGE_GUIDE.md
+README_START_HERE.md
+VERSION.txt
+__pycache__/config.cpython-313.pyc
+__pycache__/npy_table_io.cpython-313.pyc
+__pycache__/run_prpad_threshold_sensitivity_fast.cpython-313.pyc
+__pycache__/stage1_statistics.cpython-313.pyc
+__pycache__/stage2_filtering_formal.cpython-313.pyc
+__pycache__/stage3_pixel_timeseries_streaming.cpython-313.pyc
+__pycache__/stage4_parcel_timeseries.cpython-313.pyc
+__pycache__/stage5_center_boundary.cpython-313.pyc
+__pycache__/stage6_additional_baselines.cpython-313.pyc
+__pycache__/stage6_anomaly_detection.cpython-313.pyc
+__pycache__/stage6_ba_prpad.cpython-313.pyc
+__pycache__/utils.cpython-313.pyc
+ai4b_boundary_perturbation_filtered.py
+ai4b_boundary_statistics_filtered.py
+benchmark_npy_vs_csv.py
+config.py
+convert_csv_to_npy.py
+data/AI4Boundaries/.gitkeep
+data/Sen4AgriNet/2019/TCF/.gitkeep
+data/Sen4AgriNet/2019/TCG/.gitkeep
+data/Sen4AgriNet/2019/TDG/.gitkeep
+data/Sen4AgriNet/2020/TCF/.gitkeep
+data/Sen4AgriNet/2020/TCG/.gitkeep
+data/Sen4AgriNet/2020/TDG/.gitkeep
+environment-ba-prpad.yml
+inspect_npy_table.py
+logs/.gitkeep
+npy_table_io.py
+output_npy_v1/.gitkeep
+plot_ai4b_filtered_results.py
+pycharm_run.py
+pycharm_run_2019.py
+requirements.txt
+run_pipeline_cli.py
+run_prpad_threshold_sensitivity_fast.py
+setup_data_junctions.ps1
+smoke_test_package.py
+stage1_statistics.py
+stage2_filtering_formal.py
+stage3_pixel_timeseries.py
+stage3_pixel_timeseries_streaming.py
+stage4_parcel_timeseries.py
+stage5_center_boundary.py
+stage6_additional_baselines.py
+stage6_anomaly_detection.py
+stage6_ba_prpad.py
+utils.py
+verify_environment.py
+
+Package validation:
+- Python compileall: PASSED
+- Synthetic Stage 1-6 smoke test: PASSED
+- Five-method synthetic output generation: PASSED

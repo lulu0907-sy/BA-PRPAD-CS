@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.nc
+*.npz
+*.npy
+*.tar.gz
+*.zip
+reproduction_runs/
+private_data/

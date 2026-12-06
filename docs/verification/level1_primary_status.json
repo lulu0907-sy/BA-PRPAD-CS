@@ -1,0 +1,70 @@
+{
+  "status": "SELECTED_LEVEL1_CHECKS_PASS",
+  "checks": [
+    {
+      "check": "Export manifest SHA256",
+      "rows": 384,
+      "status": "PASS",
+      "historical_pins": 255
+    },
+    {
+      "check": "F02 calibration and pAUC",
+      "rows": 1260,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "F01 archived parcel metrics to unit summaries",
+      "rows": 180,
+      "max_abs_error": 2.145505995088115e-14,
+      "status": "PASS"
+    },
+    {
+      "check": "F04 paired tests and Holm",
+      "rows": 90,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "S01 boundary-weight macro",
+      "rows": 4,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "S03 partial pAUC",
+      "rows": 3024,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E01 CI from saved draws",
+      "rows": 12,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E05 unit-to-macro summary",
+      "rows": 14,
+      "max_abs_error": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "E06 calibration and pAUC",
+      "rows": 240,
+      "max_abs_error": 0,
+      "status": "PASS"
+    }
+  ],
+  "limits": [
+    "No raw data or detector replay",
+    "E01 uses saved draws; E05 aggregates saved unit metrics",
+    "F03/S02/E02/E03/E04/DATA_QC, full F04 package and final figures not numerically rechecked",
+    "F02 bootstrap not independently regenerated"
+  ],
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

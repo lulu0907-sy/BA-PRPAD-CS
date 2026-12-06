@@ -1,0 +1,6 @@
+BA-PRPAD NPY PyCharm Complete Package v1
+Built: 2026-07-21
+Scope: Sen4AgriNet 2019/2020 x TCF/TCG/TDG, five methods, NPY I/O,
+parameter orchestration, Sen4AgriNet boundary perturbation, and AI4Boundaries.
+Scientific algorithms are retained from the recovered pipeline; the primary
+changes are storage, chunked execution, runner consolidation, and documentation.

@@ -1,0 +1,19 @@
+phase,check,rows,status,historical_pins,max_abs_error
+primary,Export manifest SHA256,384,PASS,255,
+primary,F02 calibration and pAUC,1260,PASS,,0
+primary,F01 archived parcel metrics to unit summaries,180,PASS,,2.145505995088115e-14
+primary,F04 paired tests and Holm,90,PASS,,0
+primary,S01 boundary-weight macro,4,PASS,,0
+primary,S03 partial pAUC,3024,PASS,,0
+primary,E01 CI from saved draws,12,PASS,,0
+primary,E05 unit-to-macro summary,14,PASS,,0
+primary,E06 calibration and pAUC,240,PASS,,0
+extended,F03 ablation calibration and pAUC,24,PASS,,0
+extended,F03 ablation operating points,72,PASS,,0
+extended,F03 scale summary,22,PASS,,0
+extended,S02 calibration strata and pAUC,280,PASS,,0
+extended,E02 transition_summary,360,PASS,,0
+extended,E02 case_bootstrap_ci,810,PASS,,0
+extended,E02 condition_mean,120,PASS,,0
+extended,E02 background_curve,606,PASS,,0
+extended,E02 matched_burden_brackets,6,PASS,,0
