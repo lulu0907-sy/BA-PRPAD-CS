@@ -11,6 +11,41 @@ Both selected Level-1 suites passed the server checks. See [Level 1 instructions
 - Method: the above and the historically SHA-pinned inputs (`--tier method`). Some raw data and intermediate dependencies may need further acquisition. This is a conservative input inventory, not a proof of dependency closure.
 - Raw pipeline: Sen4AgriNet original data (2019/2020, 31TCF/31TCG/31TDG). See `manifests/raw_nc_inventory.csv`. The raw inventory describes files present, not all files used in the paper. AI4Boundaries inputs and licenses require separate verification.
 
+## Original Data Sources
+
+### 1. Sen4AgriNet
+
+Sen4AgriNet provides the Sentinel-2 multispectral time series and agricultural parcel information used for NDVI time-series analysis, spatial response diagnostics, and controlled anomaly screening experiments.
+
+- Official repository: https://github.com/Orion-AI-Lab/S4A
+- Dataset: https://huggingface.co/datasets/orion-ai-lab/S4A
+- Study years: 2019 and 2020
+- Sentinel-2 tiles: 31TCF, 31TCG, and 31TDG
+
+### 2. AI4Boundaries
+
+AI4Boundaries provides agricultural parcel vector geometries and spatial sampling information for parcel geometry characterization and boundary-related analysis.
+
+Required data files:
+
+- `ai4boundaries_parcels_vector_sampled.gpkg`
+- `ai4boundaries_sampling.gpkg`
+
+Official resources:
+
+- Dataset DOI: https://doi.org/10.2905/JRC.ENFKDWG
+- Dataset publication: https://doi.org/10.5194/essd-15-317-2023
+- Download directory: https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/sampling/
+
+AI4Boundaries sampling data are provided by the European Commission, Joint Research Centre (JRC), under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/).
+
+### Data Availability and Attribution
+
+The original third-party datasets are not redistributed in this source-code repository. Users should obtain them from their official repositories and comply with the applicable licences and attribution requirements.
+
+Frozen experimental outputs for selected Level 1 numerical verification are provided separately through the GitHub Releases section, subject to the applicable redistribution requirements.
+
+
 ## Historical layout
 Retained to avoid invalidating source and path-dependent input hashes. For faithful execution use a dedicated Linux environment with the workspace mounted at `/data/sy/BA-PRAD` (not over the original research directory). Do not replace absolute paths inside pinned code. Source review and actual run reproduction are different checks.
 
