@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software or its reproducibility resources in your research, please cite this repository."
+title: "BA-PRPAD-CS: Boundary-Aware Spatial Diagnosis and Parcel-Level Anomaly Screening in Sentinel-2 NDVI Time Series"
+type: software
+authors:
+  - family-names: Sun
+    given-names: Ying
+    affiliation: "University of Science and Technology Liaoning"
+  - family-names: Li
+    given-names: Honghan
+    affiliation: "University of Science and Technology Liaoning"
+  - family-names: Zhao
+    given-names: Ji
+    affiliation: "University of Science and Technology Liaoning"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/lulu0907-sy/BA-PRPAD-CS"
+url: "https://github.com/lulu0907-sy/BA-PRPAD-CS"
+abstract: >-
+  Reproducibility resources for boundary-aware spatial diagnosis
+  and parcel-level anomaly screening in Sentinel-2 NDVI time series.
+  The repository provides archived experimental source code,
+  evaluation scripts, result-figure plotting scripts, provenance
+  manifests, and numerical verification utilities. The accompanying
+  Level 1 resources support verification of selected reported
+  statistics from frozen experimental outputs.
+keywords:
+  - Sentinel-2
+  - NDVI time series
+  - Agricultural parcels
+  - Anomaly screening
+  - Boundary-aware analysis
+  - Spatial heterogeneity
+  - Combined-scale normalization
+  - Agricultural remote sensing
+  - Reproducible research
