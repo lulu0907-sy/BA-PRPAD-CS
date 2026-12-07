@@ -1,10 +1,55 @@
-# BA-PRPAD-CS — reproduction release candidate
+# BA-PRPAD-CS — Research Reproducibility Repository
 
-**PRIVATE REVIEW — not ready for public release.** This candidate preserves the byte-identical scientific sources in the historical layout. It contains no bulk experiment arrays or full results. Do not publish before data permissions, local paths, third-party terms and independent reproduction are verified. No license is assigned yet.
+This repository provides the experimental source code,
+evaluation scripts, result-figure plotting scripts, provenance
+manifests, and reproducibility resources associated with the
+BA-PRPAD-CS study.
 
-## Quick result reproduction
+The archived scientific source files are preserved in their
+historical layout to maintain computational provenance.
+A total of 231 source files have been verified using SHA-256.
 
-Both selected Level-1 suites passed the server checks. See [Level 1 instructions](docs/LEVEL1.md) for the single entry point and exact scope. A separate frozen result archive is required. This does not establish method-level reproduction.
+The selected Level 1 verification suite comprises 18 checks
+covering 7,124 numerical records, with a maximum absolute
+discrepancy of approximately 2.15 × 10⁻¹⁴.
+
+The Level 1 resources support verification of selected reported
+statistics from frozen experimental outputs. They do not
+constitute complete end-to-end reproduction from raw satellite
+imagery and parcel geometries.
+
+The original source code is licensed under the MIT License.
+Third-party datasets and derived data remain subject to the
+applicable licensing and attribution requirements described
+in [DATA_LICENSE.md](DATA_LICENSE.md).
+
+### Reproduction Data
+
+The Level 1 results archive is available from the
+[GitHub Releases](https://github.com/lulu0907-sy/BA-PRPAD-CS/releases)
+section.
+
+Archive: `BA-PRPAD-CS_LEVEL1_RESULTS.zip`
+
+SHA-256:
+
+`6ec4309259738f22fa98ed21b174fdbfd4950b9c310966e996e755ecd87a2b88`
+
+After extracting the archive, run:
+
+```bash
+python -m pip install -r requirements-level1.txt
+python -X utf8 release/run_level1.py --data reproduction_results --out reproduction_audit
+```
+
+For source integrity verification:
+
+```bash
+python -X utf8 release/verify_sources.py
+```
+
+See [Level 1 instructions](docs/LEVEL1.md) for the
+verification scope and detailed reproduction procedures.
 
 ## Reproduction levels
 - Results: archived F04 tables and original A–C/F01–F03 results; selected S01–S03 and E01–E06 runs. Export them with `release/export_assets.py --tier results`.
