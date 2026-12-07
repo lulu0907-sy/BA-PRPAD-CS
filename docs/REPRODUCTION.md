@@ -28,3 +28,53 @@ Use frozen Stage A–C files as inputs for downstream replays rather than substi
 2. Audit historical hard-coded paths and any non-pinned inputs. Preserve source bytes; adapt through a separate runner or isolated mount.
 3. Verify S01 exact source identity, figure source mapping, original raw/AI4Boundaries coverage, and data quality warning. Keep historical failed-run inputs required by Stage B.
 4. Test an independent environment against frozen reference outputs. Add a user-approved code license and citation metadata. Do not claim reproducibility or publish a public link until confirmed.
+
+## Acquisition of Original Datasets
+
+### Sen4AgriNet
+
+The Sentinel-2 time-series data used in this study cover 2019 and 2020 and the following tiles:
+
+- 31TCF
+- 31TCG
+- 31TDG
+
+Official sources:
+
+- https://github.com/Orion-AI-Lab/S4A
+- https://huggingface.co/datasets/orion-ai-lab/S4A
+
+### AI4Boundaries
+
+The agricultural parcel geometry analysis uses the following files:
+
+- `ai4boundaries_parcels_vector_sampled.gpkg`
+- `ai4boundaries_sampling.gpkg`
+
+Download directory:
+
+https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/DRLL/AI4BOUNDARIES/sampling/
+
+Dataset DOI:
+
+https://doi.org/10.2905/JRC.ENFKDWG
+
+Dataset publication:
+
+https://doi.org/10.5194/essd-15-317-2023
+
+The sampling data are provided by the European Commission,
+Joint Research Centre (JRC), under the CC BY 4.0 licence.
+
+### Reproduction Requirements
+
+The original datasets must be obtained separately from their
+official sources.
+
+The Level 1 verification workflow uses archived experimental
+outputs and does not require downloading the complete raw
+datasets.
+
+The original dataset files are not included in the source-code
+repository. Their respective licences and attribution
+requirements remain applicable.
