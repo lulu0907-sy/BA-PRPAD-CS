@@ -1,0 +1,6 @@
+score,rho_primary,rho_common,global_hits,quota_hits,global_recall_pct,quota_recall_pct,fields,pixels,selected,targets
+Negative NDVI,0.5666,0.6206,143,217,36.11,54.80,4,1988,397,396
+BA absolute deviation,0.3982,0.4508,152,204,38.38,51.52,4,1988,397,396
+CS absolute deviation,0.4035,0.4179,165,206,41.67,52.02,4,1988,397,396
+BA signed deficit,0.5257,0.5713,169,209,42.68,52.78,4,1988,397,396
+CS signed deficit,0.5841,0.6192,197,221,49.75,55.81,4,1988,397,396

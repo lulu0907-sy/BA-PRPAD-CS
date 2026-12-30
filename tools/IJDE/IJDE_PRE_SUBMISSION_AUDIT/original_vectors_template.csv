@@ -1,0 +1,5 @@
+unit,file,parcel_id,vector_path,layer,id_column,match_column,match_value,sha256
+2019_TCF,2019_31TCF_patch_06_00.nc,893600,,,,,,
+2019_TCG,2019_31TCG_patch_06_27.nc,893600,,,,,,
+2020_TCF,2020_31TCF_patch_05_00.nc,1535629,,,,,,
+2020_TCG,2020_31TCG_patch_05_27.nc,1535629,,,,,,

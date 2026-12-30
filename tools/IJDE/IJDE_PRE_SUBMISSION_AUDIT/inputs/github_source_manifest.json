@@ -1,0 +1,42 @@
+{
+  "repository": "AmeyGohil/hack-the-harvest",
+  "expected_files": 6,
+  "verified_files": 2,
+  "files": [
+    {
+      "name": "BARC_Corn.2021-2023.gpkg",
+      "bytes": 724992,
+      "source_url": "https://raw.githubusercontent.com/AmeyGohil/hack-the-harvest/master/04_Evaluation/BARC_Corn.2021-2023.gpkg",
+      "git_blob_sha": "037ca15671868b82cd2f36b5871767a0f667829b",
+      "sha256": "9647257991ab9466d578743bc407093232fab40606bc8c5d90113039a6a50c40",
+      "status": "PASS"
+    },
+    {
+      "name": "barc_fields_explorer.ipynb",
+      "bytes": 169158,
+      "source_url": "https://raw.githubusercontent.com/AmeyGohil/hack-the-harvest/master/04_Evaluation/barc_fields_explorer.ipynb",
+      "git_blob_sha": "3368977cd7d95c1c92b8b0a7a1a00bad6d317e72",
+      "sha256": "8ccf44381e1d38fa69d30385e883bfe623a9ebc0397aee6b4e5b0b06fd37926a",
+      "status": "PASS"
+    }
+  ],
+  "errors": [
+    {
+      "name": "barc_grain_fields_wgs84.geojson",
+      "error": "RuntimeError('DOWNLOAD_FAILED')"
+    },
+    {
+      "name": "barc_labeled_fields_wgs84.csv",
+      "error": "RuntimeError('DOWNLOAD_FAILED')"
+    },
+    {
+      "name": "barc_labeled_fields_wgs84.geojson",
+      "error": "RuntimeError('DOWNLOAD_FAILED')"
+    },
+    {
+      "name": "barc_silage_fields_wgs84.geojson",
+      "error": "RuntimeError('DOWNLOAD_FAILED')"
+    }
+  ],
+  "status": "GITHUB_BOUNDARY_SOURCE_INCOMPLETE"
+}

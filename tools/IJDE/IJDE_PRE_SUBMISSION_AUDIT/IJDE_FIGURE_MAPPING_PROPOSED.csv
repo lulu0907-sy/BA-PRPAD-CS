@@ -1,0 +1,11 @@
+ijde_figure,filename,panel_ids,generator_functions,notes,local_panel_generator,public_status
+Fig. 1,Fig_1.pdf,author illustration,—,Author-drawn; IJDE study/data/BARC,Author-drawn,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. 2,Fig_2.pdf,author illustration,—,Author-drawn; IJDE framework/BARC extension,Author-drawn,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. 3,Fig_3.pdf,"4a,4b,4c,4d","p4a,p4b,p4c,p4d",AI4Boundaries geometry; spatial responses; paired weights; monthly profile,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. 4,Fig_4.pdf,"5ab,5b,5c,5d","p5ab,p5b,p5c,p5d",Dose response; robustness; normalization; ablation,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. 5,Fig_5.pdf,"6a,6b","p6a,p6b",Operating point trade-offs; ECDF,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. 6,Fig_6.pdf,"7a,7b,7c,7d","p7a,p7b,p7c,p7d",BARC maps; associations; scouting; allocation,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. S1,Fig_S1.pdf,s1,ps1,Paired pAUC intervals,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. S2,Fig_S2.pdf,s2,ps2,Partial-core coverage,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. S3,Fig_S3.pdf,s3,ps3,Temporal support,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified
+Fig. S4,Fig_S4.pdf,s4,ps4,Scouting uncertainty,IJDE_FIGURES_FINAL_V5/code/plot_paper1_figures_v5_ijde.py,NEW_IJDE_MAPPING_NOT_IN_PUBLISHED_V7_MAP; latest exact PDF assembly unverified

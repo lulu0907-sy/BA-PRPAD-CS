@@ -1,0 +1,9 @@
+field,block_m,recall_delta_pp,ci95_lower_pp,ci95_upper_pp,pixels,within_field_targets,within_field_selected,bootstrap_replicates
+APU 5,50,-6.2,-10.4,5.0,326,65,65,2000
+APU 5,100,-6.2,-10.2,1.4,326,65,65,2000
+CentralFarm 2-32A,50,6.1,-1.8,17.1,574,114,114,2000
+CentralFarm 2-32A,100,6.1,-2.0,16.8,574,114,114,2000
+CentralFarm 4-8,50,1.9,-8.4,12.5,515,103,103,2000
+CentralFarm 4-8,100,1.9,-8.6,9.3,515,103,103,2000
+NorthFarm NG-1-6,50,-0.9,-5.7,6.2,573,114,114,2000
+NorthFarm NG-1-6,100,-0.9,-6.0,8.3,573,114,114,2000

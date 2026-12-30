@@ -1,0 +1,11 @@
+{
+  "A01": "COMPLETE",
+  "A02": "COMPLETE",
+  "A03": "COMPLETE_INDEPENDENT_EVALUATION_REPLAY",
+  "A04": "COMPLETE",
+  "a03_archive_sha256": "d0e02aea3d488e5dc254cd296af0bf44e32c85a069a501e066145bc2edded4df",
+  "csv_exact_matches": 9,
+  "raw_arrays_reexecuted_in_chat": false,
+  "original_vectors_verified": false,
+  "global_spatial_disjointness_verified": false
+}

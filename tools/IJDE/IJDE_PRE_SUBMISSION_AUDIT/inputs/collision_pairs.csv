@@ -1,0 +1,3 @@
+cohort_dev,unit_dev,case_uid_dev,case_type_dev,file_dev,parcel_id,crop_label_dev,year,cohort_hold,unit_hold,case_uid_hold,case_type_hold,file_hold,crop_label_hold
+DEV,2019_TCF,2019|TCF|2019_31TCF_patch_06_00.nc|893600|seed42|core_level_shift|full_benchmark_assignment_v1,core_level_shift,2019_31TCF_patch_06_00.nc,893600,442,2019,HOLD,2019_TCG,2019|TCG|2019_31TCG_patch_06_27.nc|893600|STEP07|clean_control,clean_control,2019_31TCG_patch_06_27.nc,442
+DEV,2020_TCF,2020|TCF|2020_31TCF_patch_05_00.nc|1535629|seed42|clean_control|full_benchmark_assignment_v1,clean_control,2020_31TCF_patch_05_00.nc,1535629,170,2020,HOLD,2020_TCG,2020|TCG|2020_31TCG_patch_05_27.nc|1535629|STEP07|core_level_shift,core_level_shift,2020_31TCG_patch_05_27.nc,170
