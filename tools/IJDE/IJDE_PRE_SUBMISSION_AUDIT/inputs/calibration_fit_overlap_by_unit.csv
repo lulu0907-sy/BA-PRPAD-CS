@@ -1,0 +1,7 @@
+unit,calibration_parcels,included_in_shared_fit_pool,n_finite_iforest_observations,n_common_calibration_observations
+2019_TCF,16,16,899,852
+2019_TCG,16,16,497,463
+2019_TDG,16,16,352,343
+2020_TCF,16,16,645,644
+2020_TCG,16,16,407,302
+2020_TDG,16,16,449,447

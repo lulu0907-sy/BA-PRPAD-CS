@@ -1,0 +1,10 @@
+{
+  "status": "A03_EVALUATION_COMPLETE",
+  "strict_fit_removed_rows": 110,
+  "calibration_cases": 95,
+  "calibration_slots": 3027,
+  "hold_bg_cases": 191,
+  "hold_bg_slots": 7192,
+  "bootstrap": 10000,
+  "fit_count_rows": 9721
+}
