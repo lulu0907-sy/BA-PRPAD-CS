@@ -1,43 +1,27 @@
-# Figure Mapping — IJDE Manuscript
+# IJDE figure mapping
 
-This document describes the figure-generation workflow for the revised IJDE manuscript, *How Disturbance Coverage Alters the Effect of Within-Parcel Normalization on Sentinel-2 NDVI Anomaly Screening*.
+Figures 1 and 2 are author-prepared illustrations of the study area and framework. The eight statistical figures use [rebuild.py](../tools/IJDE/plotting/source/rebuild.py) and the [English captions](../tools/IJDE/plotting/source/English_captions.md). Paths below are relative to `tools/IJDE/plotting/`.
 
-## Current manuscript figures
+| Figure | Renderer in `source/` | CSV inputs in `data/` | Output stem |
+|---|---|---|---|
+| 3 | `plot_experiments.py` › `F3` | `coverage.csv`, `supports.csv`, `scale_diagnostic.csv` | `Fig3` |
+| 4 | `plot_experiments.py` › `F4` | `uniform_actual20.csv`, `cs_transfer.csv`, `boundary_units.csv` | `Fig4` |
+| S1 | `plot_experiments.py` › `S1` | `method_ci.csv`, `uniform_doses.csv`, `uniform_units.csv` | `FigS1` |
+| S2 | `plot_experiments.py` › `S2` | `F03_group_means.csv` | `FigS2` |
+| S3 | `plot_experiments.py` › `S3` | `dev_tau.csv`, `ablation.csv`, `supports.csv` | `FigS3` |
+| S4 | `plot_barc.py` › `s4` | `S4.csv` | `FigS4` |
+| S5 | `plot_barc.py` › `s5` | `S5.csv` | `FigS5` |
+| S6 | `plot_barc.py` › `s6` | `S6.csv` | `FigS6` |
 
-| Figure | Description | Input tables |
-|---|---|---|
-| Fig. 1 | Study area | Author-prepared illustration |
-| Fig. 2 | Dual-branch BA-PRPAD framework | Author-prepared illustration |
-| Fig. 3 | Disturbance coverage and fixed-scale mechanism | coverage, supports, scale_diagnostic |
-| Fig. 4 | Uniform perturbations, calibration transfer and boundary responses | uniform_actual20, cs_transfer, boundary_units |
-| Fig. S1 | Uniform-shift performance comparisons | method_ci, uniform_doses, uniform_units |
-| Fig. S2 | Observation-degradation analysis | F03_group_means |
-| Fig. S3 | Voting sensitivity, ablation and sample selection | dev_tau, ablation, supports |
-| Fig. S4 | BARC yield associations and scouting allocations | S4 |
-| Fig. S5 | Temporal-window sensitivity at BARC | S5 |
-| Fig. S6 | Within-field scouting uncertainty | S6 |
+The BARC renderer cross-checks all three BARC tables when available. `F03_replot_192.csv` supports preparation of the grouped input for S2. The [plotting notes](../tools/IJDE/plotting/README.md) explain the data sources.
 
-## Figure-generation scripts
-
-All eight statistical figures are generated through:
-
-`tools/IJDE/plotting/source/rebuild.py`
-
-The rendering implementation uses `plot_experiments.py` and `plot_barc.py`. The `prepare_data.py` script supports the reconstruction of selected plotting tables.
-
-Input CSV files are provided in `tools/IJDE/plotting/data/`.
-
-Install the plotting dependencies and run:
+Run from the repository root with a fresh destination. The default destination `output/` holds the reference artwork.
 
 ```bash
 python -m pip install -r tools/IJDE/plotting/requirements.txt
-python tools/IJDE/plotting/source/rebuild.py
+python -B -X utf8 tools/IJDE/plotting/source/rebuild.py --out ../ijde_figures_rebuilt
 ```
 
-The default outputs are PDF, SVG and PNG files under `tools/IJDE/plotting/output/`.
+For each stem, the destination contains `figures/<stem>.pdf`, `preview/<stem>.png` at 600 dpi and `svg/<stem>.svg`. The optional alignment audit requires a separate module. The standard command generates 24 files from the prepared tables.
 
-## Reproducibility scope
-
-The plotting workflow regenerates figures from archived statistical tables. It does not, by itself, independently reproduce all underlying experiments from raw satellite observations or BARC pixel-level yield measurements.
-
-The historical v1.0.0 figure numbering and verified Level-1 plotting entry point belong to the earlier manuscript version. The current IJDE figure numbering supersedes that historical mapping for the revised manuscript.
+The [historical Level 1 workflow](LEVEL1.md) uses the earlier figure numbering. The current IJDE figure set uses the mapping above.

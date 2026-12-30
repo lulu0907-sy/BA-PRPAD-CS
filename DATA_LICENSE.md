@@ -79,39 +79,35 @@ DOI: 10.5194/essd-15-317-2023.
 
 The BA-PRPAD-CS study processes the original parcel geometries to derive geometric and boundary-related statistics. These derived analyses are produced by the study authors and do not represent official JRC products.
 
-## 4. Derived Experimental Results
+## 4. USDA BARC yield data and boundary proxies
 
-The Level 1 reproducibility archive contains selected archived experimental outputs, evaluation scores, statistical summaries, provenance manifests, and related verification resources.
+The [USDA Beltsville Agricultural Research Center Gridded Yield Data Archive, version 1](https://doi.org/10.15482/USDA.ADC/28950746) supplies the yield data for the exploratory BARC analyses. USDA Ag Data Commons identifies the archive as U.S. Public Domain. Credit USDA Agricultural Research Service and the dataset authors. The [associated study](https://doi.org/10.1002/agg2.20474) describes the gridding procedure.
 
-These materials support the numerical verification of selected results reported in the associated manuscript.
+The [BARC boundary repository](https://github.com/AmeyGohil/hack-the-harvest) supplies `04_Evaluation/BARC_Corn.2021-2023.gpkg`. Its 2021–2023 field polygons serve as auxiliary proxies for the 2019 analysis. The original 2019 field boundaries remain unverified.
 
-The MIT License applicable to the original source code does not automatically extend to third-party data or data-derived materials.
+Obtain the [source file at the recorded commit](https://github.com/AmeyGohil/hack-the-harvest/blob/92c4ea9ed8fa95fa169456a74d6b4d08074e5525/04_Evaluation/BARC_Corn.2021-2023.gpkg) directly from the provider under its terms and verify the SHA-256 before use.
 
-Reuse and redistribution of derived experimental outputs must comply with the applicable source-data licences, attribution requirements, and any other relevant rights.
+- Source commit `92c4ea9ed8fa95fa169456a74d6b4d08074e5525`
+- SHA-256 `9647257991ab9466d578743bc407093232fab40606bc8c5d90113039a6a50c40`
+- Git blob `037ca15671868b82cd2f36b5871767a0f667829b`
 
-No additional blanket data licence is granted by this document.
+The [upstream citation instructions](https://github.com/AmeyGohil/hack-the-harvest#data-citation) identify Dulaney et al. and [Kraatz et al.](https://doi.org/10.3390/s23208595) and their associated datasets. Public access alone does not establish redistribution permission. The GeoPackage's redistribution terms require confirmation. Withhold the file and any materials requiring unresolved permissions from publication.
 
-## 5. Original Data Availability
+## 5. Copernicus Sentinel-2 Level-2A
 
-The complete original Sen4AgriNet and AI4Boundaries datasets are not redistributed through this source-code repository.
+Obtain observations from the [Copernicus Data Space Ecosystem](https://dataspace.copernicus.eu/). The [Sentinel data legal notice](https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice) allows open use subject to its conditions and requires source attribution on public communication or distribution. For original data use “Copernicus Sentinel data [Year]”. For modified observations use “Contains modified Copernicus Sentinel data [Year]”, substituting the acquisition year. For this study, credit the applicable years separately.
 
-Users should obtain the original data directly from the official sources listed above.
+- Contains modified Copernicus Sentinel data 2019
+- Contains modified Copernicus Sentinel data 2020
 
-Large intermediate datasets and raw satellite imagery are not included in the Level 1 reproduction archive.
+## 6. Derived materials and release review
 
-## 6. Reproduction Scope
+The original software is covered by the [MIT licence](LICENSE). Derived statistical summaries, archived experiment scores, audit tables and prepared plotting data retain their respective source obligations. The plotting tables include reported BARC aggregates. The score archives include parcel identifiers and evaluation outputs. Confirm permissions and attribution for each class of material before redistribution. The original satellite imagery, full source datasets and third-party GeoPackage are obtained separately.
 
-The Level 1 resources support verification of selected numerical results from archived experimental outputs.
+### Availability and permissions
 
-They do not constitute complete end-to-end reproduction from raw satellite imagery and parcel geometries.
+- **Already public.** The main branch contains score tables, parcel identifiers, calibration observations, audit inputs and derived plotting data. Earlier commits also contain these materials. Public availability does not establish redistribution rights.
+- **PRIVATE_ARCHIVED.** The original A03 archive, strict-score inputs, R4 server and replay JSON files and detailed new audit outputs are held locally. Release requires permission and privacy review.
+- **NEEDS_PERMISSION_CONFIRMATION.** The BARC GeoPackage, parcel-level data, third-party derivatives and any new evidence packages require separate review. The MIT software licence grants no additional data rights.
 
-For detailed reproduction instructions, archived source mappings, and known limitations, refer to:
-
-- `README.md`
-- `docs/REPRODUCTION.md`
-- `docs/LEVEL1.md`
-- `docs/FIGURE_MAPPING.md`
-
-## 7. Acknowledgements
-
-The authors acknowledge the Sen4AgriNet dataset developers, the European Commission Joint Research Centre, the original agricultural parcel data providers, and the Copernicus Sentinel programme for making the underlying research data available.
+The [IJDE guide](docs/IJDE_QUICKSTART.md) describes the available evaluation and figure workflows. The authors acknowledge the Sen4AgriNet developers, the European Commission Joint Research Centre, the parcel data providers, USDA and the Copernicus Sentinel programme.
